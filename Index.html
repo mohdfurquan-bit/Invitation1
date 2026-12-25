@@ -221,32 +221,313 @@ section{padding:clamp(70px,9vw,116px) 22px}
 }
 
 /* Burgundy panel: clearer hierarchy, spacing and contrast */
-.hero-visual{background:#542e37;color:#fff8ef;padding:30px 28px}
-.hero-visual:after{display:none}
-.visual-inner{max-width:350px}
-.visual-kicker{font-size:10px;line-height:1.5;letter-spacing:.2em;color:#f0d9cd}
-.monogram{border-color:#d9b995;color:#fff1e4;margin-bottom:20px}
-.monogram:before{border-color:rgba(238,211,190,.48)}
-.monogram:after{border-color:rgba(238,211,190,.4)}
-.visual-date{font-size:clamp(40px,4.3vw,52px);line-height:1.12;letter-spacing:.025em;color:#fff8ef;margin:16px 0}
-.visual-date span{color:#e8c6a6!important}
-.visual-rule{width:54px;margin:18px auto;border-color:#d9b995}
-.visual-time{font:italic 20px/1.4 var(--serif);color:#fff0e5;margin:0}
-.visual-ceremony{font:600 10px/1.5 var(--sans);letter-spacing:.2em;color:#e5c49f;margin-top:7px}
-.visual-verse{font:italic 16px/1.65 var(--serif);color:#f2e2d8;max-width:300px;margin:19px auto 0}
-.visual-bottom{display:flex;justify-content:center;gap:12px;align-items:center;flex-wrap:wrap;border-top:1px solid rgba(238,211,190,.35);padding-top:14px;margin-top:20px;font-size:10px;line-height:1.5;letter-spacing:.13em;color:#f5e8df}
-.visual-bottom span{padding:0;color:#e8c6a6}
-.visual-bottom b{font-weight:500;color:#e8c6a6}
-@media(max-width:800px){.hero-visual{padding:32px 26px}}
-@media(max-width:580px){
- .hero-visual{padding:30px 24px}
- .monogram{width:92px;height:92px;font-size:39px;margin-bottom:17px}
- .visual-date{font-size:39px;margin:13px 0}
- .visual-time{font-size:19px}
- .visual-verse{font-size:15px;line-height:1.6;margin-top:16px}
- .visual-bottom{margin-top:17px;padding-top:12px}
+/* Burgundy parental duas section */
+
+.hero-visual {
+  min-height: 0;
+  padding: 34px 24px;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+  isolation: isolate;
+
+  background: radial-gradient(
+    ellipse at 50% 42%,
+    #70434b 0%,
+    #542e37 56%,
+    #40232c 100%
+  );
+
+  color: #fff8ef;
 }
 
+.hero-visual::before {
+  content: "";
+  position: absolute;
+  inset: 15px;
+
+  border: 1px solid rgba(230, 199, 157, 0.48);
+
+  pointer-events: none;
+}
+
+.hero-visual::after {
+  content: "";
+  position: absolute;
+
+  width: 76%;
+  max-width: 390px;
+  aspect-ratio: 1;
+
+  border: 1px solid rgba(230, 199, 157, 0.13);
+  border-radius: 50%;
+
+  pointer-events: none;
+}
+
+
+/* Main content */
+
+.dua-art {
+  position: relative;
+  z-index: 1;
+
+  width: min(100%, 390px);
+
+  text-align: center;
+  color: #f7eadb;
+
+  padding: 12px 4px 8px;
+}
+
+
+/* Heading */
+
+.dua-heading {
+  font-size: 9px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+
+  color: #e6c79d;
+}
+
+
+/* Decorative symbol */
+
+.dua-symbol {
+  font-size: 30px;
+  color: #e6c79d;
+
+  margin: 8px 0 4px;
+}
+
+
+/* Dua text */
+
+.dua-quote {
+  font-family: Georgia, serif;
+  font-style: italic;
+
+  font-size: clamp(19px, 2.1vw, 25px);
+  line-height: 1.48;
+
+  max-width: 330px;
+  margin: 0 auto;
+
+  color: #fff4e8;
+}
+
+
+/* Caption */
+
+.dua-caption {
+  font-size: 9px;
+  letter-spacing: 0.19em;
+  text-transform: uppercase;
+
+  color: #e6c79d;
+
+  margin-top: 12px;
+}
+
+
+/* SVG flowing lines */
+
+.dua-flow {
+  display: block;
+
+  width: 100%;
+  height: 112px;
+
+  margin: 5px auto 0;
+
+  overflow: visible;
+}
+
+.dua-flow path {
+  fill: none;
+
+  stroke: #d8b58b;
+  stroke-width: 1.25;
+  stroke-linecap: round;
+
+  stroke-dasharray: 5 8;
+
+  animation: duaDash 8s linear infinite;
+
+  opacity: 0.9;
+}
+
+.dua-flow .thread {
+  stroke: #f0d7b4;
+  stroke-width: 0.8;
+
+  stroke-dasharray: 2 9;
+
+  animation-duration: 12s;
+}
+
+
+/* Glowing particles */
+
+.dua-flow circle {
+  fill: #f0d7b4;
+
+  filter: drop-shadow(
+    0 0 4px rgba(240, 215, 180, 0.75)
+  );
+
+  animation: duaGlow 2.8s ease-in-out infinite alternate;
+}
+
+
+/* Bride and groom */
+
+.dua-recipients {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+
+  gap: 12px;
+  margin-top: -4px;
+}
+
+.dua-recipient {
+  flex: 1;
+  min-width: 0;
+
+  color: #fff1e2;
+
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-size: 17px;
+}
+
+.dua-recipient small {
+  display: block;
+
+  margin-top: 5px;
+
+  color: #e6c79d;
+
+  font-size: 8px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.dua-heart {
+  color: #e6c79d;
+  font-size: 18px;
+}
+
+
+/* Closing dua */
+
+.dua-foot {
+  font-family: Georgia, serif;
+  font-style: italic;
+
+  font-size: 14px;
+  line-height: 1.5;
+
+  color: #e9d3c1;
+
+  margin: 16px auto 0;
+  max-width: 300px;
+}
+
+
+/* Animations */
+
+@keyframes duaDash {
+  to {
+    stroke-dashoffset: -104;
+  }
+}
+
+@keyframes duaGlow {
+  from {
+    opacity: 0.35;
+    r: 2;
+  }
+
+  to {
+    opacity: 1;
+    r: 3.5;
+  }
+}
+
+
+/* Tablet */
+
+@media (max-width: 800px) {
+
+  .hero-visual {
+    padding: 28px 20px;
+  }
+
+  .dua-art {
+    max-width: 350px;
+  }
+
+  .dua-flow {
+    height: 94px;
+  }
+
+}
+
+
+/* Mobile */
+
+@media (max-width: 480px) {
+
+  .hero-visual {
+    padding: 25px 18px;
+  }
+
+  .hero-visual::before {
+    inset: 12px;
+  }
+
+  .dua-heading {
+    font-size: 8px;
+  }
+
+  .dua-quote {
+    font-size: 19px;
+    max-width: 270px;
+  }
+
+  .dua-flow {
+    height: 78px;
+  }
+
+  .dua-recipient {
+    font-size: 15px;
+  }
+
+  .dua-foot {
+    font-size: 13px;
+    margin-top: 12px;
+  }
+
+}
+
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .dua-flow path,
+  .dua-flow circle {
+    animation: none !important;
+  }
+
+}
 
 /* Mobile hero rebuild: stack cleanly, prevent clipping and keep the burgundy card compact. */
 @media (max-width: 600px) {
@@ -363,19 +644,64 @@ section{padding:clamp(70px,9vw,116px) 22px}
    <span>Thursday<br>28 Rajjab-ul-Murajjab 1448 Hijri</span>
   </div>
  </div>
- <div class="hero-visual">
-  <div class="visual-inner">
-   <div class="visual-kicker">A blessed beginning</div>
-   <div class="monogram">I<span style="font-size:27px;color:#dfc1b2">&amp;</span>M</div>
-   <div class="visual-date">07 <span style="font-size:.48em;color:#e3c6b8">/</span> 01 <span style="font-size:.48em;color:#e3c6b8">/</span> 2027</div>
-   <div class="visual-rule"></div>
-   <div class="visual-time">Thursday · 9:00 PM</div>
-   <div class="visual-ceremony">THE NIKAH CEREMONY</div>
-   <p class="visual-verse">A moment of faith, a promise of forever,<br>and duas for a lifetime of barakah.</p>
-   <div class="visual-bottom"><span>Dinner to follow</span><b>Hyderabad</b></div>
+<div class="hero-visual"
+     aria-label="A visual representation of parents' duas flowing towards the bride and groom">
+
+  <div class="dua-art">
+
+    <div class="dua-heading">A parent's heartfelt dua</div>
+
+    <div class="dua-symbol">❧</div>
+
+    <p class="dua-quote">
+      May Allah surround this blessed union with love,
+      mercy and a lifetime of barakah.
+    </p>
+
+    <div class="dua-caption">
+      With every prayer · With every hope
+    </div>
+
+    <svg class="dua-flow" viewBox="0 0 360 112"
+         role="img"
+         aria-label="Golden streams of duas flowing towards the couple">
+
+      <path d="M180 0 C180 34 78 28 78 105"/>
+      <path class="thread" d="M180 0 C180 38 78 38 78 105"/>
+
+      <path d="M180 0 C180 34 282 28 282 105"/>
+      <path class="thread" d="M180 0 C180 38 282 38 282 105"/>
+
+      <path d="M180 0 C180 48 180 55 180 105"/>
+
+      <circle cx="180" cy="12" r="2.5"/>
+      <circle cx="78" cy="88" r="2.5"/>
+      <circle cx="282" cy="88" r="2.5"/>
+
+    </svg>
+
+    <div class="dua-recipients">
+
+      <div class="dua-recipient">
+        The Bride
+        <small>Beloved Daughter</small>
+      </div>
+
+      <div class="dua-heart">✦</div>
+
+      <div class="dua-recipient">
+        The Groom
+        <small>Syed Moizuddin · Saif</small>
+      </div>
+
+    </div>
+
+    <div class="dua-foot">
+      May your home always be filled with sakinah.
+    </div>
+
   </div>
-  <div class="scroll-cue">Scroll to discover the celebrations · ↓</div>
- </div>
+</div>
 </header>
 
 <section>
@@ -466,6 +792,21 @@ section{padding:clamp(70px,9vw,116px) 22px}
  </div>
 </footer>
 <script>
+ document.addEventListener("DOMContentLoaded", () => {
+
+  const duaArt = document.querySelector(".dua-art");
+
+  if (!duaArt) return;
+
+  const particles = duaArt.querySelectorAll(".dua-flow circle");
+
+  particles.forEach((particle, index) => {
+
+    particle.style.animationDelay = `${index * 0.7}s`;
+
+  });
+
+});
 const opening = document.getElementById("opening");
 const book = document.getElementById("book");
 
@@ -487,6 +828,7 @@ function tick(){
  Object.entries(parts).forEach(([key,value])=>document.getElementById(key).textContent=String(value).padStart(2,"0"));
 }
 tick();setInterval(tick,1000);
+ 
 </script>
 </body>
 </html>

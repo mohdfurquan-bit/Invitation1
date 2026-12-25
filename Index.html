@@ -247,6 +247,71 @@ section{padding:clamp(70px,9vw,116px) 22px}
  .visual-bottom{margin-top:17px;padding-top:12px}
 }
 
+
+/* Mobile hero rebuild: stack cleanly, prevent clipping and keep the burgundy card compact. */
+@media (max-width: 600px) {
+  .hero {
+    display: flex !important;
+    flex-direction: column !important;
+    min-height: 0 !important;
+    width: 100%;
+    overflow: visible !important;
+  }
+  .hero-copy {
+    width: 100%;
+    min-width: 0;
+    padding: 30px 22px 32px !important;
+    align-items: flex-start;
+    overflow-wrap: anywhere;
+  }
+  .hero-copy:after { display: none !important; }
+  .mark { font-size: 8px; letter-spacing: .16em; line-height: 1.6; }
+  .bismillah { width: 100%; text-align: center !important; font-size: 23px !important; line-height: 2; margin: 16px 0 12px !important; }
+  .invite-line { font-size: 19px; }
+  .family { font-size: clamp(30px, 8.2vw, 39px) !important; line-height: 1.04; overflow-wrap: normal; }
+  .intro { font-size: 17px !important; line-height: 1.45; margin: 12px 0 !important; }
+  .bride-block { width: 100%; max-width: none; margin: 10px 0 !important; padding: 10px 0 !important; }
+  .bride-name { font-size: clamp(30px, 8vw, 38px) !important; }
+  .names { font-size: clamp(37px, 10vw, 48px) !important; line-height: 1; }
+  .groom { font-size: 22px; }
+  .parent { font-size: 10px; line-height: 1.5; }
+  .hero-date { width: 100%; max-width: none; gap: 8px 14px; margin-top: 16px !important; padding-top: 12px !important; align-items: center; }
+  .hero-date strong { font-size: 23px !important; }
+  .hero-date span { font-size: 8px; line-height: 1.6; }
+
+  .hero-visual {
+    display: flex !important;
+    width: 100%;
+    min-height: 0 !important;
+    height: auto !important;
+    padding: 32px 24px 30px !important;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+  }
+  .hero-visual:before { inset: 12px !important; }
+  .hero-visual:after { display: none !important; }
+  .visual-inner { width: 100%; max-width: 320px !important; min-width: 0; }
+  .visual-kicker { font-size: 9px; letter-spacing: .18em; }
+  .monogram { width: 78px !important; height: 78px !important; font-size: 34px !important; margin: 13px auto 14px !important; }
+  .monogram span { font-size: 21px !important; }
+  .visual-date { white-space: normal !important; font-size: clamp(32px, 9vw, 39px) !important; line-height: 1.12 !important; letter-spacing: 0 !important; margin: 10px 0 !important; }
+  .visual-date span { font-size: .48em !important; }
+  .visual-rule { margin: 13px auto !important; }
+  .visual-time { font-size: 18px !important; line-height: 1.4; }
+  .visual-ceremony { font-size: 9px; letter-spacing: .16em; }
+  .visual-verse { max-width: 270px !important; font-size: 15px !important; line-height: 1.5 !important; margin: 13px auto 0 !important; }
+  .visual-bottom { margin: 15px auto 0 !important; padding-top: 11px !important; gap: 7px 12px !important; font-size: 8px !important; letter-spacing: .1em !important; }
+  .scroll-cue { display: none !important; }
+}
+@media (max-width: 360px) {
+  .hero-copy { padding-left: 18px !important; padding-right: 18px !important; }
+  .family { font-size: 29px !important; }
+  .hero-date { flex-wrap: wrap; }
+  .hero-visual { padding-left: 19px !important; padding-right: 19px !important; }
+  .visual-verse { font-size: 14px !important; }
+}
+
 </style>
 </head>
 <body>
@@ -292,7 +357,7 @@ section{padding:clamp(70px,9vw,116px) 22px}
   <div class="small-label">The Groom</div>
   <div class="names">Syed Moizuddin</div>
   <p class="groom">(Saif)</p>
-  <p class="parent">Son of Mr. Syed Mohiuddin (Masood) Sahab</p>
+  <p class="parent">Son of Mr. Syed Mohiuddin (Masood) Sahab </p>
   <div class="hero-date">
    <strong>07.01.2027</strong>
    <span>Thursday<br>28 Rajjab-ul-Murajjab 1448 Hijri</span>
@@ -318,7 +383,7 @@ section{padding:clamp(70px,9vw,116px) 22px}
   <div class="eyebrow">With gratitude &amp; duas</div>
   <h2 class="heading">A blessed beginning.</h2>
   <div class="flourish">— ✦ —</div>
-  <p class="message">By the grace of the Almighty Allah And Prophet Muhammad ﷺ, two lives begin a new chapter. Your presence and duas will make this blessed occasion all the more meaningful.</p>
+  <p class="message">By the grace of the Almighty Allah And Prophet Muhammad  ﷺ, two lives begin a new chapter. Your presence and duas will make this blessed occasion all the more meaningful.</p>
  </div>
 </section>
 
@@ -330,7 +395,7 @@ section{padding:clamp(70px,9vw,116px) 22px}
   </div>
   <div class="event-grid">
    <article class="event">
-    <div class="event-number">01 / The Wedding</div>
+    <div class="event-number">01 / The Wedding Ceremony</div>
     <h3>Nikah Ceremony</h3>
     <div class="event-date">Thursday, 7 January 2027</div>
     <div class="event-line"></div>
@@ -338,7 +403,7 @@ section{padding:clamp(70px,9vw,116px) 22px}
     <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gulzar+Function+Hall+Panjeshah+Hyderabad">Open map ↗</a>
    </article>
    <article class="event">
-    <div class="event-number">02 / The Valima</div>
+    <div class="event-number">02 / The Wedding Reception</div>
     <h3>Valima Dinner</h3>
     <div class="event-date">Saturday, 9 January 2027</div>
     <div class="event-line"></div>
@@ -391,7 +456,7 @@ section{padding:clamp(70px,9vw,116px) 22px}
 </section>
 <footer class="footer">
  <div class="eyebrow">With best compliments</div>
- <strong>Near &amp; Dear</strong>
+ <strong>Khlji Family, Near &amp; Dear</strong>
  <div class="contact-block">
   <div class="contact-label">For enquiries &amp; assistance</div>
   <a class="contact-link" href="tel:+918074062795" aria-label="Call Mohd Abdul Furquan at +91 8074062795">

@@ -75,114 +75,127 @@ a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
 .visual-inner{z-index:1;text-align:center;max-width:340px;width:100%}
 .monogram{width:138px;height:138px;border:1px solid rgba(223,193,178,.78);border-radius:50%;display:grid;place-items:center;margin:0 auto 36px;font:italic 53px var(--serif);color:#f0d8cd;position:relative}
 .destiny-section {
+    box-sizing: border-box;
     position: relative;
-    max-width: 680px;
-    margin: 55px auto;
-    padding: 55px 35px;
+    width: min(88%, 620px);
+    margin: 35px auto;
+    padding: 38px 28px;
+
     text-align: center;
+    background: linear-gradient(145deg, #fbf4e7, #eee1c9);
+    border: 1px solid #b99a65;
+    outline: 1px solid rgba(185, 154, 101, 0.45);
+    outline-offset: 4px;
 
-    /* Contrasting ivory panel */
-    background: linear-gradient(
-        145deg,
-        #f8f0df,
-        #eee0c5,
-        #f7edda
-    );
-
-    border: 1px solid #c5a46a;
-    outline: 1px solid rgba(197, 164, 106, 0.5);
-    outline-offset: 7px;
-
-    box-shadow:
-        0 12px 35px rgba(0, 0, 0, 0.25),
-        inset 0 0 25px rgba(169, 130, 73, 0.10);
-
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18);
     color: #713b37;
-    overflow: hidden;
-}
-
-/* Decorative corners */
-.destiny-section::before,
-.destiny-section::after {
-    content: "✦";
-    position: absolute;
-    color: #a9844f;
-    font-size: 25px;
-}
-
-.destiny-section::before {
-    top: 15px;
-    left: 20px;
-}
-
-.destiny-section::after {
-    bottom: 15px;
-    right: 20px;
 }
 
 .destiny-top {
     display: block;
     font-family: 'DM Sans', sans-serif;
     font-size: 10px;
-    letter-spacing: 4px;
-    color: #a17b43;
-    font-weight: 600;
+    letter-spacing: 2.5px;
+    line-height: 1.8;
+    color: #987344;
 }
 
 .destiny-section h2 {
     font-family: 'Cormorant Garamond', serif;
-    font-size: clamp(38px, 6vw, 55px);
-    line-height: 1.05;
+    font-size: clamp(34px, 5vw, 49px);
+    line-height: 1.08;
     font-weight: 500;
     font-style: italic;
     color: #713b37;
-    margin: 25px 0 15px;
+    margin: 20px 0 12px;
 }
 
 .destiny-divider {
-    font-size: 32px;
+    font-size: 25px;
     color: #b18b52;
-    margin: 20px 0;
+    margin: 14px 0;
 }
 
 .destiny-section p {
     font-family: 'Cormorant Garamond', serif;
-    font-size: 20px;
-    line-height: 1.8;
+    font-size: 19px;
+    line-height: 1.65;
     color: #72564b;
-    max-width: 510px;
-    margin: 15px auto;
+    max-width: 460px;
+    margin: 12px auto;
 }
 
 .destiny-footer {
     display: block;
-    margin-top: 30px;
-    padding-top: 18px;
-    border-top: 1px solid rgba(169, 132, 79, 0.5);
+    margin-top: 22px;
+    padding-top: 15px;
+    border-top: 1px solid rgba(169, 132, 79, 0.4);
 
     font-family: 'DM Sans', sans-serif;
-    font-size: 10px;
-    letter-spacing: 2.5px;
-    text-transform: uppercase;
+    font-size: 9px;
+    letter-spacing: 1.8px;
+    line-height: 1.8;
     color: #987344;
 }
 
-/* Mobile responsiveness */
-@media (max-width: 600px) {
-    .destiny-section {
-        margin: 35px 20px;
-        padding: 42px 22px;
-    }
+/* MOBILE DESIGN */
+@media screen and (max-width: 480px) {
 
-    .destiny-section p {
-        font-size: 18px;
+    .destiny-section {
+        width: calc(100% - 38px);
+        margin: 25px auto;
+        padding: 29px 19px;
+        outline-offset: 3px;
     }
 
     .destiny-top {
-        font-size: 9px;
-        letter-spacing: 2px;
+        font-size: 8px;
+        letter-spacing: 1.8px;
+    }
+
+    .destiny-section h2 {
+        font-size: 35px;
+        line-height: 1.05;
+        margin: 17px 0 12px;
+    }
+
+    .destiny-divider {
+        font-size: 22px;
+        margin: 12px 0;
+    }
+
+    .destiny-section p {
+        font-size: 17px;
+        line-height: 1.55;
+        margin: 11px auto;
+    }
+
+    .destiny-footer {
+        font-size: 8px;
+        letter-spacing: 1.3px;
+        margin-top: 19px;
+        padding-top: 12px;
     }
 }
+
+/* EXTRA SMALL PHONES */
+@media screen and (max-width: 360px) {
+
+    .destiny-section {
+        width: calc(100% - 30px);
+        padding: 25px 15px;
+    }
+
+    .destiny-section h2 {
+        font-size: 31px;
+    }
+
+    .destiny-section p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+}
+ 
 .monogram:before,.monogram:after{content:"";position:absolute;inset:9px;border:1px solid rgba(223,193,178,.4);border-radius:50%}
 .monogram:after{inset:-9px;border-style:dashed;opacity:.55}
 .visual-kicker{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:#e4cfc5}

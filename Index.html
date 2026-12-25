@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f5f1e8">
+<meta name="description" content="Wedding invitation for the marriage ceremony of the Khilji family and Syed Moizuddin (Saif).">
+<title>A Wedding Celebration | Khilji Family</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+ --paper:#f6f3ef;--paper-deep:#eae5e1;--ink:#242936;--muted:#777783;
+ --olive:#202b43;--olive-light:#53617b;--gold:#b58b79;--gold-light:#dfc1b2;
+ --line:rgba(55,65,88,.2);--serif:"Cormorant Garamond",Georgia,serif;
+ --sans:"DM Sans",Arial,sans-serif;--shadow:0 22px 60px rgba(31,39,58,.10)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+::selection{background:var(--gold-light);color:var(--ink)}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--gold);outline-offset:5px}
+.topline{height:5px;background:linear-gradient(90deg,#202b43,#c49a88,#202b43)}
+.hero{min-height:min(900px,100svh);display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.92fr);background:var(--paper);overflow:hidden}
+.hero-copy{padding:clamp(42px,7vw,100px) clamp(28px,8vw,118px);display:flex;flex-direction:column;justify-content:center;position:relative;z-index:1}
+.hero-copy:after{content:"";position:absolute;right:0;top:10%;height:80%;border-right:1px solid var(--line)}
+.mark{font-size:9px;letter-spacing:.26em;text-transform:uppercase;color:var(--olive-light);display:flex;align-items:center;gap:13px}
+.mark:before{content:"";width:35px;border-top:1px solid var(--gold)}
+.bismillah{font:30px "Amiri",serif;color:var(--gold);margin:34px 0 25px;direction:rtl;text-align:left}
+.invite-line{font:italic 23px var(--serif);color:var(--muted);margin:0 0 12px}
+.family{font:500 clamp(31px,4vw,48px)/.98 var(--serif);margin:0;letter-spacing:-.025em;color:var(--ink)}
+.family span{font-size:.68em;color:var(--muted);font-style:italic;letter-spacing:0}
+.intro{font:clamp(19px,2vw,22px)/1.42 var(--serif);max-width:470px;color:#6e6d75;margin:23px 0 23px}
+.small-label{font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.names{font:500 clamp(38px,5.4vw,66px)/.98 var(--serif);letter-spacing:-.035em;margin:10px 0;color:var(--olive)}
+.names .amp{font-style:italic;font-weight:400;color:var(--gold);font-size:.78em}
+.groom{font:24px var(--serif);margin:0;color:var(--ink)}
+.parent{font-size:11px;color:var(--muted);margin:6px 0 0;letter-spacing:.035em}
+.hero-date{margin-top:31px;padding-top:18px;border-top:1px solid var(--line);display:flex;align-items:center;gap:19px;max-width:420px}
+.hero-date strong{font:600 26px var(--serif);color:var(--olive);white-space:nowrap}
+.hero-date span{font-size:9px;line-height:1.8;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero-visual{background:radial-gradient(ellipse at 50% 35%,#46536f 0%,var(--olive) 62%,#151e31 100%);color:var(--paper);display:flex;align-items:center;justify-content:center;position:relative;padding:46px;isolation:isolate}
+.hero-visual:before{content:"";position:absolute;inset:22px;border:1px solid rgba(223,193,178,.48);pointer-events:none}
+.hero-visual:after{content:"";position:absolute;width:min(68%,440px);aspect-ratio:1;border:1px solid rgba(223,193,178,.22);border-radius:50%;pointer-events:none}
+.visual-inner{z-index:1;text-align:center;max-width:340px;width:100%}
+.monogram{width:138px;height:138px;border:1px solid rgba(223,193,178,.78);border-radius:50%;display:grid;place-items:center;margin:0 auto 36px;font:italic 53px var(--serif);color:#f0d8cd;position:relative}
+.monogram:before,.monogram:after{content:"";position:absolute;inset:9px;border:1px solid rgba(223,193,178,.4);border-radius:50%}
+.monogram:after{inset:-9px;border-style:dashed;opacity:.55}
+.visual-kicker{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:#e4cfc5}
+.visual-date{font:500 clamp(42px,5vw,55px)/.98 var(--serif);margin:18px 0;color:#f8f1e5}
+.visual-date small{display:block;font:9px var(--sans);letter-spacing:.17em;text-transform:uppercase;color:#d7d4d8;margin-top:15px}
+.visual-rule{width:48px;border-top:1px solid var(--gold-light);margin:25px auto}
+.visual-time{font:italic 21px var(--serif);color:#eadbd5}
+.scroll-cue{position:absolute;bottom:33px;left:50%;transform:translateX(-50%);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#e4cfc5;white-space:nowrap}
+section{padding:clamp(70px,9vw,116px) 22px}
+.wrap{width:min(960px,100%);margin:0 auto}
+.center{text-align:center}
+.eyebrow{font-size:9px;letter-spacing:.27em;text-transform:uppercase;color:var(--gold)}
+.heading{font:500 clamp(38px,5.8vw,60px)/1.04 var(--serif);letter-spacing:-.025em;color:var(--olive);margin:14px 0}
+.flourish{color:var(--gold);font-size:17px;letter-spacing:.5em;margin:19px 0}
+.message{font:clamp(20px,2.3vw,23px)/1.58 var(--serif);color:#6e6d75;max-width:690px;margin:0 auto}
+.events{background:var(--paper-deep)}
+.event-heading{display:flex;align-items:end;justify-content:space-between;gap:24px;margin-bottom:38px}
+.event-heading .heading{margin-bottom:0}
+.event-heading p{font:italic 19px var(--serif);color:var(--muted);max-width:230px;margin:0 0 5px}
+.event-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.event{background:rgba(250,248,242,.88);border:1px solid rgba(181,139,121,.42);padding:clamp(27px,4vw,44px);position:relative;min-height:360px;box-shadow:0 10px 30px rgba(35,43,64,.045);transition:transform .3s ease,box-shadow .3s ease,border-color .3s ease}
+.event:before{content:"";position:absolute;inset:8px;border:1px solid rgba(181,139,121,.22);pointer-events:none}
+.event:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:rgba(181,139,121,.72)}
+.event-number{font:italic 17px var(--serif);color:var(--gold)}
+.event h3{font:500 clamp(32px,4vw,39px) var(--serif);color:var(--olive);margin:14px 0 8px}
+.event-date{font:20px var(--serif);color:#72766d}
+.event-line{height:1px;background:var(--line);width:48px;margin:22px 0}
+.event-detail{font-size:12px;line-height:1.95;color:#646b61}
+.event-detail strong{font-weight:600;color:var(--ink)}
+.map{display:inline-block;margin-top:18px;text-decoration:none;text-transform:uppercase;letter-spacing:.15em;font-size:9px;color:var(--olive);border-bottom:1px solid var(--gold);padding-bottom:5px;transition:color .2s,border-color .2s}
+.map:hover{color:#8b6d3f;border-color:var(--olive)}
+.countdown{background:linear-gradient(125deg,#151e31,var(--olive) 55%,#35435f);color:var(--paper);padding:78px 20px}
+.countdown .heading{color:var(--paper)}
+.countdown .eyebrow{color:#e5c9bd}
+.timer{display:flex;justify-content:center;gap:clamp(20px,6vw,70px);margin-top:36px}
+.unit{min-width:55px}
+.unit strong{display:block;font:500 clamp(36px,7vw,60px) var(--serif);color:#efd5ca;font-variant-numeric:tabular-nums}
+.unit span{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#d5dbd2}
+.urdu-section{background:#faf7f0}
+.urdu-section .heading{font-family:"Amiri",serif}
+.urdu-copy{direction:rtl;text-align:center;font:clamp(20px,2.5vw,23px)/2.05 "Amiri",serif;color:#343d55;max-width:760px;margin:28px auto 0}
+.urdu-copy .bism{font-size:30px;color:var(--gold)}
+.urdu-copy .highlight{color:#9b7161}
+.footer{background:#171f31;color:#d8d4c8;text-align:center;padding:46px 20px}
+.footer .eyebrow{color:#e5c9bd}
+.footer strong{display:block;font:italic 35px var(--serif);font-weight:400;color:#f2e2dc;margin:10px 0}
+.footer p{font:italic 18px var(--serif);margin:0;color:#d0cbd0}
+@media(max-width:800px){
+ .hero{grid-template-columns:1fr;min-height:auto}
+ .hero-copy{padding:58px clamp(26px,8vw,70px) 62px}
+ .hero-copy:after{display:none}
+ .hero-visual{min-height:460px;padding:42px}
+ .scroll-cue{display:none}
+ .event-heading{align-items:start;display:block}
+ .event-heading p{margin-top:12px}
+}
+@media(max-width:580px){
+ section{padding:66px 19px}
+ .hero-copy{padding:45px 24px 50px}
+ .bismillah{text-align:center;margin:30px 0 24px}
+ .hero-visual{min-height:400px;padding:32px}
+ .event-grid{grid-template-columns:1fr;gap:16px}
+ .event{min-height:0;padding:30px}
+ .timer{gap:clamp(12px,4vw,22px)}
+ .unit{min-width:48px}
+ .unit span{font-size:8px;letter-spacing:.14em}
+ .hero-date{gap:13px;flex-wrap:wrap}
+ .hero-date strong{font-size:24px}
+ .urdu-copy{line-height:2}
+}
+@media(prefers-reduced-motion:no-preference){
+ .hero-copy>*{animation:fadeUp .75s both}
+ .hero-copy>*:nth-child(2){animation-delay:.07s}
+ .hero-copy>*:nth-child(3){animation-delay:.14s}
+ .hero-copy>*:nth-child(4){animation-delay:.21s}
+ .hero-copy>*:nth-child(5){animation-delay:.28s}
+ .hero-visual .visual-inner{animation:fadeUp .9s .18s both}
+ @keyframes fadeUp{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<div class="topline"></div>
+<header class="hero">
+ <div class="hero-copy">
+  <div class="mark">A celebration of love and new beginnings</div>
+  <div class="bismillah">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+  <p class="invite-line">With hearts full of joy,</p>
+  <h1 class="family"><span>Mr. and Mrs.</span><br>Mohammed Abdul<br>Saleem Khilji</h1>
+  <p class="intro">Mr. and Mrs. Mohammed Abdul Saleem Khilji are delighted to celebrate the marriage of their beloved daughter with</p>
+  <div class="small-label">The groom</div>
+  <div class="names">Syed Moizuddin</div>
+  <p class="groom">(Saif)</p>
+  <p class="parent">Son of Mr. Syed Mohiuddin (Masood)</p>
+  <div class="hero-date">
+   <strong>07.01.2027</strong>
+   <span>Thursday<br>28 Rajjab-ul-Murajjab 1448 Hijri</span>
+  </div>
+ </div>
+ <div class="hero-visual">
+  <div class="visual-inner">
+   <div class="monogram">I<span style="font-size:27px;color:#dfc1b2">&amp;</span>M</div>
+   <div class="visual-kicker">The Nikah Ceremony</div>
+   <div class="visual-date">7 January<br>2027<small>Thursday · 9:00 p.m.</small></div>
+   <div class="visual-rule"></div>
+   <div class="visual-time">Dinner to follow</div>
+  </div>
+  <div class="scroll-cue">Scroll to explore · ↓</div>
+ </div>
+</header>
+
+<section>
+ <div class="wrap center">
+  <div class="eyebrow">With gratitude &amp; duas</div>
+  <h2 class="heading">A day made special by your presence.</h2>
+  <div class="flourish">— ✦ —</div>
+  <p class="message">With the blessings of the Almighty, this joyous occasion marks the beginning of a beautiful new chapter. It would mean so much to share these cherished moments with you. Your presence, prayers and heartfelt wishes will make the celebration truly memorable.</p>
+ </div>
+</section>
+
+<section class="events" id="celebrations">
+ <div class="wrap">
+  <div class="event-heading">
+   <div><div class="eyebrow">Wedding festivities</div><h2 class="heading">The Celebrations</h2></div>
+   <p>Two special evenings to cherish.</p>
+  </div>
+  <div class="event-grid">
+   <article class="event">
+    <div class="event-number">01 / The Wedding</div>
+    <h3>Nikah Ceremony</h3>
+    <div class="event-date">Thursday, 7 January 2027</div>
+    <div class="event-line"></div>
+    <div class="event-detail"><strong>Nikah</strong> · 9:00 p.m.<br><strong>Dinner</strong> · To follow<br><br><strong>Gulzar Function Hall</strong><br>Panjeshah, Gulzar Houz Road,<br>Hyderabad.</div>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Gulzar+Function+Hall+Panjeshah+Hyderabad">Open map ↗</a>
+   </article>
+   <article class="event">
+    <div class="event-number">02 / The Valima</div>
+    <h3>Valima Dinner</h3>
+    <div class="event-date">Saturday, 9 January 2027</div>
+    <div class="event-line"></div>
+    <div class="event-detail"><strong>Dinner</strong> · 9:30 p.m.<br><br><strong>Premier Palace</strong><br>Near Airport Road,<br>Pahadi Shareef, Hyderabad.</div>
+    <a class="map" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Premier+Palace+Pahadi+Shareef+Hyderabad">Open map ↗</a>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="countdown">
+ <div class="wrap center">
+  <div class="eyebrow">The moments are getting closer</div>
+  <h2 class="heading">Counting down to the Nikah</h2>
+  <div class="timer" aria-live="off" aria-label="Countdown to the Nikah ceremony">
+   <div class="unit"><strong id="days">00</strong><span>Days</span></div>
+   <div class="unit"><strong id="hours">00</strong><span>Hours</span></div>
+   <div class="unit"><strong id="minutes">00</strong><span>Minutes</span></div>
+   <div class="unit"><strong id="seconds">00</strong><span>Seconds</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="urdu-section">
+ <div class="wrap center">
+  <div class="eyebrow">دعوت نامہ</div>
+  <h2 class="heading">اردو دعوت نامہ</h2>
+  <div class="flourish">— ✦ —</div>
+  <div class="urdu-copy">
+   <div class="bism">بِسْمِ اللّٰہِ الرَّحْمٰنِ الرَّحِيْمِ</div>
+   جناب الحاج محمد عبدالغفور خلجی صاحب و اہلیہ مرحومین کی دُعاؤں سے<br>
+   ہماری نورِ نظر دُخترِ نیک اختر کا عقدِ مسعود<br>
+   <span class="highlight">عزیزم سیّد معزالدّین (سَیف)</span><br>
+   فرزند جناب سید محی الدین (مسعود)<br>
+   سے بفضلہ تعالیٰ طے پایا ہے۔<br>
+   محفلِ عقد میں آپ کی تشریف آوری و تناولِ طعام و دعائے خیر کے آرزومند۔<br>
+   <span class="highlight">محمد عبد السلیم خلجی و اہلیہ</span><br><br>
+   <span class="highlight">ان شاء اللہ بتاریخ: 7 جنوری 2027ء</span><br>
+   28 رجب المرجب 1448ھ بروز جمعرات<br>
+   نکاح: 9 بجے شب &nbsp; | &nbsp; طعام: بعد نکاح<br>
+   مقام: گلزار فنکشن ہال، پنجہ شاہ، گلزار حوض روڈ، حیدرآباد<br><br>
+   <span class="highlight">طعامِ ولیمہ</span><br>
+   بتاریخ: 9 جنوری 2027ء بروز ہفتہ<br>
+   بوقت: 9:30 بجے شب<br>
+   بمقام: پریمیر پیالس، نیئر ایئرپورٹ روڈ، پہاڑی شریف، حیدرآباد<br><br>
+   <span class="highlight">المنتظرین: عزیز و اقارب</span>
+  </div>
+ </div>
+</section>
+<footer class="footer">
+ <div class="eyebrow">With warm regards from</div>
+ <strong>Near &amp; Dear</strong>
+ <p>We look forward to celebrating with you.</p>
+</footer>
+<script>
+const nikahDate = new Date("2027-01-07T21:00:00+05:30").getTime();
+function tick(){
+ const remaining=Math.max(0,nikahDate-Date.now());
+ const parts={days:Math.floor(remaining/86400000),hours:Math.floor(remaining/3600000)%24,minutes:Math.floor(remaining/60000)%60,seconds:Math.floor(remaining/1000)%60};
+ Object.entries(parts).forEach(([key,value])=>document.getElementById(key).textContent=String(value).padStart(2,"0"));
+}
+tick();setInterval(tick,1000);
+</script>
+</body>
+</html>
